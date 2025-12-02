@@ -1,0 +1,212 @@
+Build a complete portfolio website for “Lakshana Sampath” using React (Vite or CRA).
+Use a pastel lilac + soft purple theme with minimal, clean, Apple-like design + modern glassmorphism effects.
+Add smooth animations, component-based structure, and responsive layout.
+
+🎨 STYLE REQUIREMENTS
+
+Framework: React
+
+Design vibe: Minimal · Clean · Soft Apple aesthetic
+
+Theme: Pastel lilac + soft purple + white
+
+Components: glassmorphic cards · rounded corners (20–30px) · soft shadows
+
+Animations:
+
+fade-in, slide-up
+
+card hover lift
+
+subtle glow interactions
+
+Layout: fully responsive, centered, spacious
+
+Typography: elegant, clean sans-serif
+
+📁 STRUCTURE THE PROJECT LIKE THIS
+src/
+  components/
+    Navbar.jsx
+    Hero.jsx
+    About.jsx
+    Skills.jsx
+    Projects.jsx
+    CPStats.jsx
+    Achievements.jsx
+    Contact.jsx
+    Footer.jsx
+  pages/
+    Home.jsx
+  assets/
+    (Add placeholder images)
+  App.jsx
+  index.jsx
+
+
+Use React Router only if needed; single-page structure with smooth scrolling is fine.
+
+🧭 BUILD THESE SECTIONS
+1️⃣ Hero Section
+
+Name: Lakshana Sampath
+
+One-liner tagline:
+“Blending clarity, craft, and clean flow into every build.”
+
+CTA buttons:
+
+View Resume
+
+Explore Projects
+
+Add soft gradient lilac background
+
+Add smooth fade + subtle parallax animations
+
+2️⃣ About Me Section
+
+Use this text exactly:
+
+I’m Lakshana Sampath, a CSBS student who enjoys creating simple, thoughtful digital experiences while understanding the business logic behind them.
+I love blending creativity with problem-solving — building clean interfaces and also exploring how technology supports real-world processes and decision-making.
+I learn by doing, improving, and connecting tech with practical outcomes.
+
+Design:
+
+Glass card
+
+Circular profile placeholder
+
+Soft glowing lilac border
+
+3️⃣ Skills Section
+
+Use pill-shaped animations or grid cards.
+
+Languages:
+C · C++ · Java · Python
+
+Frontend:
+HTML · CSS · JavaScript · React · Next.js
+
+Backend:
+Spring Boot · Maven
+
+Databases:
+SQL · MongoDB
+
+Tools:
+Git · GitHub
+
+Cloud & Media:
+Firebase · Cloudinary
+
+4️⃣ Projects Section
+
+Build reusable ProjectCard.jsx with:
+
+Title
+
+Description
+
+Tech stack
+
+GitHub link
+
+“View Project” button
+
+Glass hover effect
+
+Leave space for 3–6 projects (user will add later).
+
+5️⃣ Competitive Programming Stats Section
+
+Create clean stat cards with icons.
+
+LeetCode: lakshanasampath (Top 8.04%, Max Rating 1787)
+
+CodeChef: lakshana11 (1477, 2★)
+
+GitHub: lakshanaaaaa
+
+GFG: lakshanasaapua
+
+HackerRank: lakshanasampath1
+
+Codeforces: lakshanaSampath
+
+Badges:
+
+Gold in C
+
+Silver in Problem Solving
+
+Bronze in Python
+
+UI:
+
+Soft pastel cards
+
+Hover glow
+
+Animated icons
+
+6️⃣ Achievements Section
+
+Display as a clean vertical timeline or badge-style layout.
+
+First prize in TechFeud – Technovegenza
+
+Presented research paper “CareTalk” – ICCCSS 2025
+
+Solved 1100+ coding problems
+
+NPTEL Certified – Problem Solving through C
+
+7️⃣ Contact Section
+
+Include:
+
+Name
+
+Email
+
+Message
+
+Submit button (no backend required, just UI)
+
+Static details:
+
+Email: lakshanasampath916@gmail.com
+
+LinkedIn: https://www.linkedin.com/in/lakshana-sampath
+
+GitHub: https://github.com/lakshanaaaaa
+
+Use a clean form with soft purple shadow + smooth input focus animations.
+
+8️⃣ Footer
+
+Minimal, centered.
+
+Text:
+“Designed with 💜 by Lakshana.”
+
+🛠️ REACT FUNCTIONAL REQUIREMENTS
+
+Use React functional components
+
+Use hooks where needed
+
+Add smooth scroll for navbar links
+
+Keep code clean and modular
+
+Use CSS modules or Tailwind (either is fine)
+
+Fully responsive for mobile, tablet, desktop
+
+🔚 END OF PROMPT
+
+(Generate the full React source code and file structure.)
