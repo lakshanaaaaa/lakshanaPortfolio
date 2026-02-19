@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { User } from "lucide-react";
+import myPhoto from "../assets/laksss.jpg";
 
 export function About() {
   const ref = useRef(null);
@@ -45,7 +46,12 @@ export function About() {
               >
                 <div className="w-48 h-48 md:w-56 md:h-56 rounded-full bg-gradient-to-br from-primary/20 to-purple-400/20 flex items-center justify-center glow-border animate-glow-pulse">
                   <div className="w-44 h-44 md:w-52 md:h-52 rounded-full bg-card flex items-center justify-center border-4 border-primary/30">
-                    <User className="w-20 h-20 md:w-24 md:h-24 text-primary/60" />
+                    {/* <User className="w-20 h-20 md:w-24 md:h-24 text-primary/60" /> */}
+                    <img
+                      src={myPhoto}
+                      alt="Lakshana Sampath"
+                      className="w-full h-full rounded-full object-cover"
+                    />    
                   </div>
                 </div>
                 <div className="absolute -bottom-2 -right-2 w-16 h-16 rounded-full bg-primary/20 blur-xl" />

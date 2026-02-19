@@ -20,8 +20,8 @@ const platforms = [
   {
     name: "CodeChef",
     username: "lakshana11",
-    stat: "1477",
-    subStat: "2★ Coder",
+    stat: "1789",
+    subStat: "3★ Coder",
     icon: SiCodechef,
     url: "https://www.codechef.com/users/lakshana11",
     color: "#5B4638",
@@ -38,7 +38,7 @@ const platforms = [
   {
     name: "GeeksforGeeks",
     username: "lakshanasaapua",
-    stat: "280+",
+    stat: "89",
     subStat: "Problems Solved",
     icon: SiGeeksforgeeks,
     url: "https://www.geeksforgeeks.org/user/lakshanasaapua",
@@ -47,8 +47,8 @@ const platforms = [
   {
     name: "HackerRank",
     username: "lakshanasampath1",
-    stat: "5★",
-    subStat: "Problem Solving",
+    stat: "66",
+    subStat: "Problems (via Codolio)",
     icon: SiHackerrank,
     url: "https://www.hackerrank.com/lakshanasampath1",
     color: "#00EA64",
@@ -61,6 +61,15 @@ const platforms = [
     icon: SiCodeforces,
     url: "https://codeforces.com/profile/lakshanaSampath",
     color: "#1F8ACB",
+  },
+  {
+    name: "CodeStudio",
+    username: "lakshanasampath",
+    stat: "45",
+    subStat: "Problems (via Codolio)",
+    icon: SiGithub, // Placeholder icon since CodeStudio icon not available
+    url: "https://www.codingninjas.com/studio/profile/lakshanasampath",
+    color: "#FF6B35",
   },
 ];
 

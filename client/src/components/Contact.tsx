@@ -131,7 +131,7 @@ export function Contact() {
                     onChange={handleChange}
                     required
                     className="rounded-xl border-border/50 focus:border-primary transition-colors"
-                    data-testid="input-name"
+                    data-testid="input-name" 
                   />
                 </div>
 

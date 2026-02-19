@@ -22,9 +22,9 @@ const achievements = [
   },
   {
     id: 3,
-    title: "1100+ Coding Problems Solved",
+    title: "1081+ Coding Problems Solved",
     event: "Multiple Platforms",
-    description: "Solved over 1100 coding problems across LeetCode, CodeChef, GFG, HackerRank, and Codeforces.",
+    description: "Solved over 1081 coding problems across LeetCode, CodeChef, GFG, HackerRank, CodeStudio, and Codeforces.",
     icon: Code,
     color: "#4CAF50",
   },

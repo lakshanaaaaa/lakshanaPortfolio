@@ -84,42 +84,64 @@ export function Skills() {
           </p>
         </motion.div>
 
-        <div className="max-w-5xl mx-auto space-y-8">
-          {skillCategories.map((category, categoryIndex) => (
-            <motion.div
-              key={category.title}
-              initial={{ opacity: 0, y: 30 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.6, delay: categoryIndex * 0.1 }}
-              data-testid={`skills-category-${category.title.toLowerCase().replace(/\s+/g, '-')}`}
-            >
-              <h3 className="text-lg font-semibold mb-4 text-muted-foreground">
-                {category.title}
-              </h3>
-              <div className="flex flex-wrap gap-3">
-                {category.skills.map((skill, skillIndex) => {
-                  const Icon = skill.icon;
-                  return (
-                    <motion.div
-                      key={skill.name}
-                      initial={{ opacity: 0, scale: 0.8 }}
-                      animate={isInView ? { opacity: 1, scale: 1 } : {}}
-                      transition={{
-                        duration: 0.4,
-                        delay: categoryIndex * 0.1 + skillIndex * 0.05,
-                      }}
-                      whileHover={{ scale: 1.05, y: -2 }}
-                      className="glass-card px-5 py-3 rounded-full flex items-center gap-2 cursor-default transition-all duration-300 hover:shadow-lg glow-border-intense"
-                      data-testid={`skill-${skill.name.toLowerCase().replace(/\s+/g, '-')}`}
+        <div className="max-w-6xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="glass-card rounded-3xl overflow-hidden"
+          >
+            <div className="overflow-x-auto">
+              <table className="w-full">
+                <thead>
+                  <tr className="border-b border-border/50">
+                    <th className="text-left py-4 px-6 font-semibold text-primary">Category</th>
+                    <th className="text-left py-4 px-6 font-semibold text-primary">Technologies</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {skillCategories.map((category, categoryIndex) => (
+                    <motion.tr
+                      key={category.title}
+                      initial={{ opacity: 0, x: -20 }}
+                      animate={isInView ? { opacity: 1, x: 0 } : {}}
+                      transition={{ duration: 0.5, delay: categoryIndex * 0.1 }}
+                      className="border-b border-border/30 hover:bg-primary/5 transition-colors"
+                      data-testid={`skills-category-${category.title.toLowerCase().replace(/\s+/g, '-')}`}
                     >
-                      <Icon className="w-5 h-5 text-primary" />
-                      <span className="font-medium text-sm">{skill.name}</span>
-                    </motion.div>
-                  );
-                })}
-              </div>
-            </motion.div>
-          ))}
+                      <td className="py-5 px-6 font-medium text-muted-foreground whitespace-nowrap align-top">
+                        {category.title}
+                      </td>
+                      <td className="py-5 px-6">
+                        <div className="flex flex-wrap gap-3">
+                          {category.skills.map((skill, skillIndex) => {
+                            const Icon = skill.icon;
+                            return (
+                              <motion.div
+                                key={skill.name}
+                                initial={{ opacity: 0, scale: 0.8 }}
+                                animate={isInView ? { opacity: 1, scale: 1 } : {}}
+                                transition={{
+                                  duration: 0.4,
+                                  delay: categoryIndex * 0.1 + skillIndex * 0.05,
+                                }}
+                                whileHover={{ scale: 1.05, y: -2 }}
+                                className="glass-card px-4 py-2 rounded-full flex items-center gap-2 cursor-default transition-all duration-300 hover:shadow-lg glow-border-intense"
+                                data-testid={`skill-${skill.name.toLowerCase().replace(/\s+/g, '-')}`}
+                              >
+                                <Icon className="w-4 h-4 text-primary" />
+                                <span className="font-medium text-sm">{skill.name}</span>
+                              </motion.div>
+                            );
+                          })}
+                        </div>
+                      </td>
+                    </motion.tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </motion.div>
         </div>
       </div>
     </section>
