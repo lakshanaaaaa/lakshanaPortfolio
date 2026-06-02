@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { ExternalLink } from "lucide-react";
-import { 
-  SiLeetcode, SiCodechef, SiGithub, SiGeeksforgeeks, 
-  SiHackerrank, SiCodeforces 
+import {
+  SiLeetcode, SiCodechef, SiGithub, SiGeeksforgeeks,
+  SiHackerrank, SiCodeforces
 } from "react-icons/si";
 
 const platforms = [
@@ -80,23 +80,39 @@ export function CPStats() {
   return (
     <section
       id="cpstats"
-      className="py-20 md:py-32 bg-background"
+      className="py-20 md:py-32 bg-background relative overflow-hidden"
       ref={ref}
       data-testid="section-cpstats"
     >
-      <div className="container mx-auto px-4 md:px-6">
+      {/* Floating orbs */}
+      <motion.div
+        className="floating-orb w-64 h-64 bg-primary/5 -top-16 -right-20"
+        animate={{ x: [0, -25, 0], y: [0, 30, 0] }}
+        transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
+      />
+      <motion.div
+        className="floating-orb w-48 h-48 bg-purple-400/5 bottom-10 -left-20"
+        animate={{ x: [0, 30, 0], y: [0, -25, 0] }}
+        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+      />
+
+      <div className="container mx-auto px-4 md:px-6 relative z-10">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
+          initial={{ opacity: 0, y: 80, scale: 0.85, filter: "blur(10px)" }}
+          animate={isInView ? { opacity: 1, y: 0, scale: 1, filter: "blur(0px)" } : {}}
+          transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
           className="text-center mb-12"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4" data-testid="text-cpstats-title">
             Competitive <span className="gradient-text">Programming</span>
           </h2>
-          <p className="text-muted-foreground max-w-xl mx-auto">
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.8, delay: 0.3 }}
+            className="text-muted-foreground max-w-xl mx-auto">
             My coding profiles across various platforms
-          </p>
+          </motion.p>
         </motion.div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
@@ -108,10 +124,36 @@ export function CPStats() {
                 href={platform.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                initial={{ opacity: 0, y: 30 }}
-                animate={isInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="group glass-card rounded-2xl p-6 transition-all duration-300 hover:shadow-xl glass-card-hover cursor-pointer"
+                initial={{ 
+                  opacity: 0, 
+                  x: index % 3 === 0 ? -200 : index % 3 === 1 ? 0 : 200,
+                  y: index % 3 === 1 ? 150 : 60, 
+                  scale: 0.5, 
+                  rotateY: index % 2 === 0 ? 40 : -40,
+                  rotateX: 20,
+                  filter: "blur(15px)" 
+                }}
+                animate={isInView ? { 
+                  opacity: 1, 
+                  x: 0, 
+                  y: 0, 
+                  scale: 1, 
+                  rotateY: 0,
+                  rotateX: 0,
+                  filter: "blur(0px)" 
+                } : {}}
+                transition={{ duration: 1.2, delay: index * 0.15, ease: [0.22, 1, 0.36, 1] }}
+                whileHover={{ 
+                  y: -14, 
+                  scale: 1.08, 
+                  rotateY: 8, 
+                  rotateX: -5,
+                  boxShadow: "0 30px 60px rgba(0,0,0,0.2)",
+                  transition: { duration: 0.4 }
+                }}
+                whileTap={{ scale: 0.92, rotateX: 5 }}
+                className="group glass-card rounded-2xl p-6 transition-all duration-300 hover:shadow-xl glass-card-hover cursor-pointer icon-hover"
+                style={{ perspective: "1000px", transformStyle: "preserve-3d" }}
                 data-testid={`card-platform-${platform.name.toLowerCase()}`}
               >
                 <div className="flex items-start justify-between mb-4">

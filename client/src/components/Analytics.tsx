@@ -342,24 +342,29 @@ export function Analytics() {
     >
       <div className="container mx-auto px-4 md:px-6">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
+          initial={{ opacity: 0, y: 80, scale: 0.85, filter: "blur(10px)" }}
+          animate={isInView ? { opacity: 1, y: 0, scale: 1, filter: "blur(0px)" } : {}}
+          transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
           className="text-center mb-12"
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4" data-testid="text-analytics-title">
             Performance <span className="gradient-text">Analytics</span>
           </h2>
-          <p className="text-muted-foreground max-w-xl mx-auto">
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.8, delay: 0.3 }}
+            className="text-muted-foreground max-w-xl mx-auto">
             Visualizing my coding journey with data
-          </p>
+          </motion.p>
         </motion.div>
 
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.1 }}
+            initial={{ opacity: 0, y: 80, scale: 0.8, rotateX: 8 }}
+            animate={isInView ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
+            transition={{ duration: 1, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+            whileHover={{ y: -8, scale: 1.02 }}
             className="lg:col-span-1"
           >
             <GlassCard>
@@ -389,9 +394,10 @@ export function Analytics() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            initial={{ opacity: 0, y: 80, scale: 0.8, rotateX: 8 }}
+            animate={isInView ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
+            transition={{ duration: 1, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            whileHover={{ y: -8, scale: 1.02 }}
             className="lg:col-span-2"
           >
             <GlassCard>
@@ -425,9 +431,10 @@ export function Analytics() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.3 }}
+            initial={{ opacity: 0, y: 80, scale: 0.8, rotateX: 8 }}
+            animate={isInView ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
+            transition={{ duration: 1, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+            whileHover={{ y: -8, scale: 1.02 }}
           >
             <GlassCard>
               <h3 className="text-lg font-semibold mb-4" data-testid="chart-codechef-rating">CodeChef Rating</h3>
@@ -458,9 +465,10 @@ export function Analytics() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.4 }}
+            initial={{ opacity: 0, y: 80, scale: 0.8, rotateX: 8 }}
+            animate={isInView ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
+            transition={{ duration: 1, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
+            whileHover={{ y: -8, scale: 1.02 }}
           >
             <GlassCard>
               <h3 className="text-lg font-semibold mb-4" data-testid="chart-github-heatmap">GitHub Contributions</h3>
@@ -487,9 +495,10 @@ export function Analytics() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.5 }}
+            initial={{ opacity: 0, y: 80, scale: 0.8, rotateX: 8 }}
+            animate={isInView ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
+            transition={{ duration: 1, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            whileHover={{ y: -8, scale: 1.02 }}
           >
             <GlassCard className="flex flex-col items-center justify-center h-full">
               <h3 className="text-lg font-semibold mb-6" data-testid="chart-total-problems">Total Problems Solved</h3>
@@ -528,9 +537,10 @@ export function Analytics() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.6 }}
+            initial={{ opacity: 0, y: 80, scale: 0.8, rotateX: 8 }}
+            animate={isInView ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
+            transition={{ duration: 1, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            whileHover={{ y: -8, scale: 1.02 }}
             className="lg:col-span-2"
           >
             <GlassCard>
@@ -554,9 +564,10 @@ export function Analytics() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.7 }}
+            initial={{ opacity: 0, y: 80, scale: 0.8, rotateX: 8 }}
+            animate={isInView ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
+            transition={{ duration: 1, delay: 0.7, ease: [0.22, 1, 0.36, 1] }}
+            whileHover={{ y: -8, scale: 1.02 }}
           >
             <GlassCard>
               <h3 className="text-lg font-semibold mb-4" data-testid="chart-badges">Skill Badges & Achievements</h3>
@@ -604,9 +615,10 @@ export function Analytics() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.6, delay: 0.8 }}
+            initial={{ opacity: 0, y: 80, scale: 0.8, rotateX: 8 }}
+            animate={isInView ? { opacity: 1, y: 0, scale: 1, rotateX: 0 } : {}}
+            transition={{ duration: 1, delay: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            whileHover={{ y: -8, scale: 1.02 }}
             className="lg:col-span-2"
           >
             <GlassCard>
