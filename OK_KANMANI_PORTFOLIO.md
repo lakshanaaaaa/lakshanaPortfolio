@@ -3,7 +3,6 @@
 A cinematic portfolio website inspired by Mani Ratnam's "OK Kanmani" - featuring warm Chennai morning light aesthetics, elegant typography, and smooth animations.
 
 ## 🎬 Features
-
 ### Cinematic Intro Animation
 - **Film grain texture** overlay for authentic 35mm feel
 - **Golden letterbox line** drawing animation
